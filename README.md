@@ -73,4 +73,4 @@ python dogrusal_prob.py
 
 ## Lisans
 
-MIT
+Kod MIT. TrashNet ve OpenAI'ın CLIP kodu ile ağırlıkları da MIT lisanslı; veri seti ve ağırlık dosyası repoya eklenmedi.
